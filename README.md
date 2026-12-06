@@ -403,6 +403,7 @@ Miscellaneous utilities and web interfaces for identity management systems.
 - [Smallstep Certificates](https://smallstep.com/certificates/) - A private certificate authority (X.509 & SSH) and related tools for secure automated certificate management. ([Source Code](https://github.com/smallstep/certificates)) `Apache-2.0` `Go`
 - [Wren:IDM](https://wrensecurity.org/projects/wrenidm/) - Identity management and governance platform for lifecycle management, access governance, and comprehensive auditability. ([Source Code](https://github.com/WrenSecurity/wrenidm)) `CDDL-1.0` `Java`
 - [ZITADEL](https://zitadel.com/) - Cloud-native Identity & Access Management solution providing a platform for secure authentication, authorization and identity management. ([Source Code](https://github.com/zitadel/zitadel)) `Apache-2.0` `Go/Docker/K8S`
+- [SpecStream](https://specstream.ai/data) - Live web data engine with 922M+ public entity records, structured datasets, and Web Search / Extract APIs.
 
 
 ### IT Asset Management
